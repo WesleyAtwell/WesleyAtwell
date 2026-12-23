@@ -24,7 +24,7 @@ A Go/Vue network-design simulator. Model cloud networks, trace traffic paths, an
 
 Seven commits accepted into mainline across tracing, cryptography, TCP/IPv6, and netdevsim, with links to the upstream record.
 
-### [TrueTunnel VPN](https://github.com/Wes2000ley/TrueTunnel-VPN)
+### [TrueTunnel VPN](https://github.com/WesleyAtwell/TrueTunnel-VPN)
 
 C++23 Windows networking with Wintun, TLS/DTLS 1.3, and a React/WebView2 desktop separated from the privileged network worker. Release 3.1.0 still awaits real-network qualification of the current desktop/worker boundary.
 
@@ -34,8 +34,8 @@ Python/React workflows for assessments, inventory, reporting, and host operation
 
 ## More open-source work
 
-- [ElfGloss / Parf Edhellen](https://github.com/Wes2000ley/Parf-Edhellen): a Go dictionary service with reproducible imports, search APIs, and Docker delivery.
+- [ElfGloss / Parf Edhellen](https://github.com/WesleyAtwell/Parf-Edhellen): a Go dictionary service with reproducible imports, search APIs, and Docker delivery.
 - [C++ support for jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp/pull/26): parser, indexing, storage, documentation, and tests.
-- [Prime-power cutoff tail bounds](https://github.com/Wes2000ley/prime-power-cutoff-tail-bounds): an exact-integer verifier and reproducible certificate.
+- [Prime-power cutoff tail bounds](https://github.com/WesleyAtwell/prime-power-cutoff-tail-bounds): an exact-integer verifier and reproducible certificate.
 
 Several projects remain private; the portfolio provides public briefs and working demos.
